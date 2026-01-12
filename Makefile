@@ -1,0 +1,10 @@
+CONTIKI_PROJECT = Greenhouse
+all: $(CONTIKI_PROJECT)
+
+CONTIKI = ../
+TARGET_LIBFILES += -lm
+MAKE_MAC ?= MAKE_MAC_CSMA
+MAKE_NET = MAKE_NET_NULLNET
+PROJECT_SOURCEFILES += utils.c
+
+include $(CONTIKI)/Makefile.include
